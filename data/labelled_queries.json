@@ -1,0 +1,146 @@
+[
+  {
+    "query": "What is the capital of France?",
+    "label": "easy"
+  },
+  {
+    "query": "Translate hello to Spanish",
+    "label": "easy"
+  },
+  {
+    "query": "What time is it in Hyderabad?",
+    "label": "easy"
+  },
+  {
+    "query": "Who wrote Romeo and Juliet?",
+    "label": "easy"
+  },
+  {
+    "query": "What is 12 plus 7?",
+    "label": "easy"
+  },
+  {
+    "query": "Explain photosynthesis in simple words for a school student",
+    "label": "easy"
+  },
+  {
+    "query": "What is the currency of Japan?",
+    "label": "easy"
+  },
+  {
+    "query": "How many days are in February?",
+    "label": "easy"
+  },
+  {
+    "query": "What color do you get mixing blue and yellow?",
+    "label": "easy"
+  },
+  {
+    "query": "Name the largest planet",
+    "label": "easy"
+  },
+  {
+    "query": "What is the boiling point of water?",
+    "label": "easy"
+  },
+  {
+    "query": "Who painted the Mona Lisa?",
+    "label": "easy"
+  },
+  {
+    "query": "What does CPU stand for?",
+    "label": "easy"
+  },
+  {
+    "query": "How many continents are there?",
+    "label": "easy"
+  },
+  {
+    "query": "What is the past tense of run?",
+    "label": "easy"
+  },
+  {
+    "query": "Give a synonym for happy",
+    "label": "easy"
+  },
+  {
+    "query": "What is the capital of Telangana?",
+    "label": "easy"
+  },
+  {
+    "query": "Compare Hyderabad and Bengaluru weather in December for a trip",
+    "label": "easy"
+  },
+  {
+    "query": "Explain why gradient descent can get stuck and compare three strategies to escape local minima step-by-step",
+    "label": "hard"
+  },
+  {
+    "query": "Design a multi-step plan to migrate a 500GB Postgres database to a new region with zero downtime and justify each trade-off",
+    "label": "hard"
+  },
+  {
+    "query": "Calculate the compound interest on 250000 over 7 years at 9.5 percent and analyze how inflation changes the real return",
+    "label": "hard"
+  },
+  {
+    "query": "Debug why an agent workflow loops between retrieval and grading nodes and diagnose the root cause",
+    "label": "hard"
+  },
+  {
+    "query": "Compare RAG and fine-tuning for a support chatbot, evaluate cost, latency and accuracy trade-offs, and justify a recommendation",
+    "label": "hard"
+  },
+  {
+    "query": "Prove sqrt(2) is irrational",
+    "label": "hard"
+  },
+  {
+    "query": "Analyze churn data from 2023 and 2024, forecast next quarter, and design an experiment to evaluate a retention strategy",
+    "label": "hard"
+  },
+  {
+    "query": "Why does a permission-aware RAG system leak documents, and how would you design and evaluate a fix step-by-step",
+    "label": "hard"
+  },
+  {
+    "query": "Optimize a SQL query joining 5 tables with 10 million rows, explain the execution plan and compare indexing strategies",
+    "label": "hard"
+  },
+  {
+    "query": "Design a system to route 10000 requests per second between models and estimate cost under 3 traffic scenarios",
+    "label": "hard"
+  },
+  {
+    "query": "Evaluate whether a 0.933 accuracy classifier is actually better than a 0.583 baseline and analyze the statistical significance",
+    "label": "hard"
+  },
+  {
+    "query": "Refactor a monolithic Python service into modules, plan the migration, and justify the architecture trade-offs",
+    "label": "hard"
+  },
+  {
+    "query": "Explain why transformers use attention instead of recurrence and compare their complexity for sequences of length 4096",
+    "label": "hard"
+  },
+  {
+    "query": "Diagnose intermittent VPN failures across 3 offices, analyze logs, and design a step-by-step root cause investigation",
+    "label": "hard"
+  },
+  {
+    "query": "Calculate the sample size needed to detect a 2 percent conversion lift and explain the power analysis step-by-step",
+    "label": "hard"
+  },
+  {
+    "query": "Compare LoRA and full fine-tuning for a 7B model on 20000 examples, estimate GPU memory and evaluate quality trade-offs",
+    "label": "hard"
+  },
+  {
+    "query": "Design a durable approval workflow for agent actions and analyze failure modes when the process crashes mid-approval",
+    "label": "hard"
+  },
+  {
+    "query": "Calculate 17 percent of 3892 and justify the rounding",
+    "label": "hard"
+  }
+]
